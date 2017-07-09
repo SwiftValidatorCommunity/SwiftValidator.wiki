@@ -4,7 +4,7 @@ Welcome to the SwiftValidator Wiki where you'll find lots of additional informat
 * [Documentation](http://swiftvalidatorcommunity.github.io/SwiftValidator/)
 
 
-Coming Soon
+## Coming Soon
 * ["How-To" Articles](#)
 * [Contributing](#) - We hope that you will consider contributing to SwiftValidator!
 * [Example Applications](#) - demonstrate various features of SwiftValidator.
