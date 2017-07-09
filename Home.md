@@ -1,7 +1,9 @@
 Welcome to the SwiftValidator Wiki where you'll find lots of additional information and answers to the most frequently asked questions.
 
 * [Getting Started](https://github.com/SwiftValidatorCommunity/SwiftValidator/blob/master/README.md)
-* [Documentation]()
+* [Documentation](http://swiftvalidatorcommunity.github.io/SwiftValidator/)
+
+
 * ["How-To" Articles]()
 * [Contributing]() - We hope that you will consider contributing to SwiftValidator!
 * [Example Applications]() - demonstrate various features of SwiftValidator.
