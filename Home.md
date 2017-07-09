@@ -4,8 +4,9 @@ Welcome to the SwiftValidator Wiki where you'll find lots of additional informat
 * [Documentation](http://swiftvalidatorcommunity.github.io/SwiftValidator/)
 
 
-* ["How-To" Articles]()
-* [Contributing]() - We hope that you will consider contributing to SwiftValidator!
-* [Example Applications]() - demonstrate various features of SwiftValidator.
-* [Extensions]() - add functionality above and beyond what is included with SwiftValidator.
-* [I18n]() - You may be interested in one of the many translations that are available on our wiki.
+Coming Soon
+* ["How-To" Articles](#)
+* [Contributing](#) - We hope that you will consider contributing to SwiftValidator!
+* [Example Applications](#) - demonstrate various features of SwiftValidator.
+* [Extensions](#) - add functionality above and beyond what is included with SwiftValidator.
+* [I18n](#) - You may be interested in one of the many translations that are available on our wiki.
